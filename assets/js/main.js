@@ -4,20 +4,13 @@ document.addEventListener('DOMContentLoaded', () => {
         AOS.init({
             duration: 800,
             once: true,
-            offset: 100,
+            offset: 80,
             easing: 'ease-out-cubic'
         });
     }
 
     // 2. Theme Toggle Logic
-    const themeToggleBtn = document.getElementById('theme-toggle');
     const htmlElement = document.documentElement;
-    const darkIcon = document.getElementById('theme-toggle-dark-icon');
-    const lightIcon = document.getElementById('theme-toggle-light-icon');
-
-    // Check for saved theme preference or use system preference
-    const savedTheme = localStorage.getItem('theme');
-    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
     const setTheme = (isDark) => {
         if (isDark) {
@@ -33,7 +26,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    // Initialize Theme
+    // Check for saved theme preference or use system preference
+    const savedTheme = localStorage.getItem('theme');
+    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
     if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
         setTheme(true);
     } else {
@@ -49,12 +45,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 3. RTL Toggle Logic
-    const rtlToggleBtn = document.getElementById('rtl-toggle');
-    
     const setRTL = (isRTL) => {
         if (isRTL) {
             htmlElement.setAttribute('dir', 'rtl');
-            htmlElement.setAttribute('lang', 'ar'); // Or any RTL language
+            htmlElement.setAttribute('lang', 'ar');
             localStorage.setItem('dir', 'rtl');
         } else {
             htmlElement.setAttribute('dir', 'ltr');
@@ -96,13 +90,79 @@ document.addEventListener('DOMContentLoaded', () => {
     // 5. Dashboard Sidebar Mobile Toggle
     const sidebarToggle = document.getElementById('sidebar-toggle');
     const dashboardSidebar = document.getElementById('dashboard-sidebar');
-    if(sidebarToggle && dashboardSidebar) {
+    if (sidebarToggle && dashboardSidebar) {
         sidebarToggle.addEventListener('click', () => {
             dashboardSidebar.classList.toggle('-translate-x-full');
-            // RTL specific logic if needed can be added based on dir
-            if(htmlElement.getAttribute('dir') === 'rtl') {
+            if (htmlElement.getAttribute('dir') === 'rtl') {
                 dashboardSidebar.classList.toggle('translate-x-full');
             }
         });
+    }
+
+    // 6. Interactive Workshop Booking Form & Modal
+    const bookingForm = document.getElementById('workshop-booking-form');
+    const bookingModal = document.getElementById('booking-confirmation-modal');
+    const modalCloseBtn = document.getElementById('close-booking-modal');
+
+    if (bookingForm) {
+        // Age Group Selector Pills
+        const ageButtons = document.querySelectorAll('.age-select-btn');
+        const ageInput = document.getElementById('booking-age-input');
+
+        ageButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                ageButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-white', 'shadow-md', 'border-primary');
+                    b.classList.add('bg-white', 'text-gray-700', 'border-gray-200', 'dark:bg-dark-card', 'dark:text-gray-200', 'dark:border-gray-700');
+                });
+                btn.classList.add('bg-primary', 'text-white', 'shadow-md', 'border-primary');
+                btn.classList.remove('bg-white', 'text-gray-700', 'border-gray-200', 'dark:bg-dark-card', 'dark:text-gray-200', 'dark:border-gray-700');
+                if (ageInput) {
+                    ageInput.value = btn.getAttribute('data-age') || btn.textContent.trim();
+                }
+            });
+        });
+
+        // Form Submission
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const childName = document.getElementById('child-name')?.value || 'Young Performer';
+            const parentName = document.getElementById('parent-name')?.value || 'Parent';
+            const selectedAge = ageInput?.value || 'Ages 7–10';
+            const venue = document.getElementById('booking-venue')?.value || 'Brooklyn Studio';
+
+            const summaryEl = document.getElementById('modal-booking-summary');
+            if (summaryEl) {
+                summaryEl.innerHTML = `
+                    <div class="bg-primary/5 dark:bg-primary/20 p-4 rounded-2xl border border-primary/20 space-y-2 text-left">
+                        <p class="font-bold text-gray-900 dark:text-white flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span>
+                            Reserved for: <span class="text-primary dark:text-secondary">${childName}</span>
+                        </p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300"><strong>Parent Contact:</strong> ${parentName}</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300"><strong>Program Category:</strong> ${selectedAge}</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300"><strong>Location:</strong> ${venue}</p>
+                    </div>
+                `;
+            }
+
+            if (bookingModal) {
+                bookingModal.classList.remove('hidden');
+                bookingModal.classList.add('flex');
+            }
+        });
+    }
+
+    if (modalCloseBtn && bookingModal) {
+        modalCloseBtn.addEventListener('click', () => {
+            bookingModal.classList.add('hidden');
+            bookingModal.classList.remove('flex');
+            if (bookingForm) bookingForm.reset();
+        });
+    }
+
+    // Re-trigger Lucide icons for dynamically altered elements
+    if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
     }
 });

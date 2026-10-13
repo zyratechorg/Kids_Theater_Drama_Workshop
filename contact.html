@@ -103,17 +103,21 @@
         </div>
     </header>
 
-    <main class="pt-20">
-        <!-- SECTION 1: Contact Hero -->
-        <section class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-dark-card text-center relative overflow-hidden">
-            <div class="absolute inset-0 z-0">
-                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl"></div>
+    <main>
+        <!-- SECTION 1: Contact Hero (Consistent Standard Height) -->
+        <section class="site-hero relative bg-gradient-to-b from-purple-950 via-dark to-slate-900 text-white overflow-hidden spotlight">
+            <div class="absolute inset-0 z-0 opacity-25">
+                <img src="assets/images/kids_theater_hero.jpg" alt="StageSpark Children's Theater" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-b from-purple-950/90 via-dark/80 to-slate-900/95"></div>
             </div>
-            <div class="relative z-10 max-w-4xl mx-auto pt-16" data-aos="zoom-in">
-                <h1 class="font-display text-5xl md:text-7xl font-bold text-gray-900 dark:text-white mb-6">
-                    Let's Get in <span class="text-primary">Touch</span>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center" data-aos="zoom-in">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-secondary font-bold text-xs uppercase tracking-widest mb-6">
+                    Connect With Our Advisors
+                </span>
+                <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6">
+                    Let's Get in <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-amber-300">Touch</span>
                 </h1>
-                <p class="text-xl text-gray-600 dark:text-gray-400">Have questions about our programs, scheduling, or auditions? We'd love to hear from you.</p>
+                <p class="text-lg sm:text-xl text-gray-200 max-w-2xl mx-auto font-normal leading-relaxed">Have questions about workshop age placement, venues, sibling discounts, or special requirements? Our friendly team is here to help.</p>
             </div>
         </section>
 
@@ -278,7 +282,7 @@
     </main>
 
     <!-- FOOTER (EXACT MATCH) -->
-    <footer class="bg-gray-50 dark:bg-dark-card border-t border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 py-16">
+    <footer class="bg-gray-50 dark:bg-dark-card border-t border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 pt-10 pb-4">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
             <!-- Brand -->
             <div>
@@ -288,11 +292,11 @@
                     </div>
                     <span class="font-display font-bold text-2xl tracking-tight text-gray-900 dark:text-white">StageSpark</span>
                 </a>
-                <p class="text-gray-600 dark:text-gray-400 mb-6">Empowering children through the magic of theater. A premium drama workshop for the stars of tomorrow.</p>
-                <div class="flex gap-4">
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg></a>
+                <p class="text-gray-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">Empowering children through the magic of theater. A premium drama workshop for the stars of tomorrow.</p>
+                <div class="flex gap-3">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white shadow-sm" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white shadow-sm" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white shadow-sm" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
                 </div>
             </div>
 
@@ -331,13 +335,13 @@
             </div>
         </div>
         
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-gray-200 dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-4 border-t border-gray-200 dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
             <p>&copy; 2026 StageSpark Kids Theater & Drama Workshop. All rights reserved.</p>
             <div class="flex items-center gap-6">
                 <a href="#" class="hover:text-primary dark:hover:text-white transition-colors">Privacy Policy</a>
                 <a href="#" class="hover:text-primary dark:hover:text-white transition-colors">Terms of Service</a>
-                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="ml-2 w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-primary hover:text-white dark:hover:bg-primary transition-colors group" title="Back to top">
-                    <i data-lucide="arrow-up" class="w-5 h-5 group-hover:-translate-y-1 transition-transform"></i>
+                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="ml-2 w-8 h-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-primary hover:text-white transition-colors group" title="Back to top" aria-label="Back to top">
+                    <i data-lucide="arrow-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition-transform"></i>
                 </button>
             </div>
         </div>

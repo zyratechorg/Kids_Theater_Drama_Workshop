@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kids Theater & Drama Workshop | Home</title>
-    <meta name="description" content="A premium kids theater and drama workshop focusing on acting, stage performance, and confidence building.">
+    <title>StageSpark Kids Theater & Drama Workshop | Creative Acting for Children</title>
+    <meta name="description" content="Vibrant, confidence-building kids theater and drama workshops for ages 4–16. Acting, improvisation, musical theater, and live stage performances.">
     
     <!-- External Libraries -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -16,9 +16,9 @@
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 </head>
-<body class="bg-light text-gray-900 dark:bg-dark dark:text-gray-100 transition-colors duration-300 overflow-x-hidden">
+<body class="bg-light text-gray-900 dark:bg-dark dark:text-gray-100 transition-colors duration-300 overflow-x-hidden font-sans">
 
-    <!-- HEADER -->
+    <!-- HEADER (EXACT MATCH) -->
     <header class="fixed w-full top-0 z-50 glass shadow-sm transition-all">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
@@ -63,13 +63,13 @@
         <!-- Mobile Navigation -->
         <div id="mobile-menu" class="hidden xl:hidden glass border-t border-gray-200 dark:border-gray-800">
             <a href="index.html" class="block px-3 py-3 text-primary font-medium bg-primary/10 rounded-lg">Home</a>
-                <a href="home2.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Home 2</a>
-                <a href="about.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">About</a>
-                <a href="programs.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Programs</a>
-                <a href="upcoming-shows.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Upcoming Shows</a>
-                <a href="instructors.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Instructors</a>
-                <a href="contact.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Contact</a>
-                <a href="dashboard.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Dashboard</a>
+            <a href="home2.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Home 2</a>
+            <a href="about.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">About</a>
+            <a href="programs.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Programs</a>
+            <a href="upcoming-shows.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Upcoming Shows</a>
+            <a href="instructors.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Instructors</a>
+            <a href="contact.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Contact</a>
+            <a href="dashboard.html" class="block px-3 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg">Dashboard</a>
 
             <div class="flex items-center gap-4 px-3 py-2">
                 <button class="theme-toggle-btn p-2 rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
@@ -80,296 +80,1033 @@
                     <i data-lucide="arrow-left-right" class="w-5 h-5 text-gray-600 dark:text-gray-300"></i>
                 </button>
             </div>
-                <div class="border-t border-gray-200 dark:border-gray-800 my-4 pt-4 pb-4 px-2">
-                    <a href="signup.html" class="block text-center px-6 py-3 bg-primary text-white font-bold rounded-xl hover:bg-primary-dark shadow-md mx-2">Sign Up</a>
-                </div>
+            <div class="border-t border-gray-200 dark:border-gray-800 my-4 pt-4 pb-4 px-2">
+                <a href="signup.html" class="block text-center px-6 py-3 bg-primary text-white font-bold rounded-xl hover:bg-primary-dark shadow-md mx-2">Sign Up</a>
             </div>
         </div>
     </header>
 
-    <main class="pt-20">
-        <!-- SECTION 1: Cinematic Hero -->
-        <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-dark">
-            <!-- Background Image with Overlay -->
-            <div class="absolute inset-0 z-0">
-                <img src="assets/images/hero-bg.jpg" alt="Theater stage" class="w-full h-full object-cover opacity-40">
-                <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-transparent"></div>
+    <main>
+        <!-- ==========================================
+             SECTION 1: HERO SECTION (Standard Height)
+             ========================================== -->
+        <section class="site-hero relative bg-gradient-to-b from-purple-950 via-dark to-slate-900 text-white overflow-hidden spotlight">
+            <!-- Ambient Stage Lighting Background -->
+            <div class="absolute inset-0 z-0 opacity-40">
+                <div class="absolute -top-32 -left-32 w-96 h-96 bg-primary rounded-full blur-[120px]"></div>
+                <div class="absolute top-1/2 -right-32 w-96 h-96 bg-secondary/30 rounded-full blur-[120px]"></div>
+                <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-accent-rose/20 rounded-full blur-[100px]"></div>
             </div>
-            
-            <!-- Theatrical Stage Light Effect -->
-            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[120%] h-[120%] opacity-30 z-0 pointer-events-none" style="background: radial-gradient(ellipse at top, rgba(107,33,168,0.8), transparent 60%);"></div>
 
-            <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16 pb-20 md:pb-0" data-aos="zoom-in" data-aos-duration="1200">
-                <span class="inline-block py-1 px-4 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-secondary font-medium tracking-widest text-sm mb-6 uppercase">Where Imagination Takes Center Stage</span>
-                <h1 class="font-display text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-                    Unleash Your Child's <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-secondary">Creative Potential</span>
-                </h1>
-                <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Join our premium theater and drama workshops designed to build confidence, teamwork, and artistic expression in young performers.</p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="programs.html" class="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary-dark text-white rounded-full font-semibold transition-all shadow-theater hover:scale-105 text-lg">Explore Programs</a>
-                    <a href="upcoming-shows.html" class="w-full sm:w-auto px-8 py-4 bg-transparent border-2 border-white/30 hover:border-white text-white rounded-full font-semibold transition-all hover:bg-white/10 text-lg">Upcoming Shows</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 2: Our Theater Story -->
-        <section class="py-20 lg:py-24 relative bg-light dark:bg-dark">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                    <div class="relative" data-aos="fade-right">
-                        <div class="absolute -top-6 -left-6 w-24 h-24 bg-secondary/20 rounded-full blur-2xl"></div>
-                        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?q=80&w=2070&auto=format&fit=crop" alt="Theater workshop session" class="rounded-2xl shadow-2xl relative z-10 w-full object-cover aspect-[4/3]">
-                        <div class="absolute -bottom-10 right-0 md:-right-10 bg-white dark:bg-dark-card p-6 rounded-2xl shadow-xl z-20 border border-gray-100 dark:border-gray-800">
-                            <p class="font-display text-4xl font-bold text-primary mb-1">15+</p>
-                            <p class="text-gray-600 dark:text-gray-400 font-medium text-sm">Years of Experience</p>
-                        </div>
-                    </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
                     
-                    <div data-aos="fade-left">
-                        <h2 class="font-display text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6">Nurturing Tomorrow's <span class="text-primary">Stars</span> Today</h2>
-                        <p class="text-gray-600 dark:text-gray-300 text-lg mb-8 leading-relaxed">
-                            At StageSpark, we believe that every child has a unique voice waiting to be heard. Our professional instructors guide students through the magical world of theater, helping them discover their hidden talents while building essential life skills in a supportive, creative environment.
+                    <!-- Left Hero Content -->
+                    <div class="lg:col-span-7 text-center lg:text-left" data-aos="fade-right">
+                        <!-- Playful Pill Badge -->
+                        <div class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-secondary text-xs sm:text-sm font-bold tracking-wide uppercase mb-6 shadow-sm">
+                            <span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+                            Where Young Imaginations Take the Spotlight! 🎭
+                        </div>
+
+                        <!-- Main Heading -->
+                        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-[1.15] mb-6">
+                            Spark Your Child's <br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary via-amber-300 to-accent-coral">Confidence & Creativity</span> <br>
+                            Through Theater!
+                        </h1>
+
+                        <!-- Subheading -->
+                        <p class="text-lg sm:text-xl text-gray-200 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+                            Joyful, colorful, and engaging drama workshops for kids ages 4–16. Guided by warm professional mentors, children learn acting, voice projection, role-play, and teamwork in a vibrant, safe theater space.
                         </p>
-                        
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
-                            <div>
-                                <div class="flex items-center gap-4 mb-2">
-                                    <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-                                        <i data-lucide="users"></i>
+
+                        <!-- Key Proof Points -->
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6 mb-8 text-sm text-gray-300 font-medium">
+                            <span class="flex items-center gap-2 bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-full">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Ages 4–16 Welcomed
+                            </span>
+                            <span class="flex items-center gap-2 bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-full">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-secondary"></i> Small Groups (1:8 Ratio)
+                            </span>
+                            <span class="flex items-center gap-2 bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-full">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-accent-coral"></i> Zero Auditions Needed
+                            </span>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+                            <a href="#book-workshop" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-secondary to-amber-500 hover:from-amber-400 hover:to-secondary text-gray-950 font-extrabold rounded-full transition-all shadow-gold hover:scale-105 flex items-center justify-center gap-2 text-base">
+                                <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                                Book a Workshop Session
+                            </a>
+                            <a href="#how-it-works" class="w-full sm:w-auto px-7 py-4 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold rounded-full transition-all hover:scale-105 flex items-center justify-center gap-2 text-base">
+                                <i data-lucide="play-circle" class="w-5 h-5 text-secondary"></i>
+                                See How It Works
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Visual with High Quality Real Performance Photography -->
+                    <div class="lg:col-span-5 relative mt-6 lg:mt-0" data-aos="fade-left" data-aos-delay="200">
+                        <div class="relative mx-auto max-w-md lg:max-w-none">
+                            <!-- Background Glow Frame -->
+                            <div class="absolute -inset-2 bg-gradient-to-r from-primary via-accent-coral to-secondary rounded-3xl blur-xl opacity-60"></div>
+                            
+                            <!-- Main Hero Photo -->
+                            <div class="relative rounded-3xl overflow-hidden border-2 border-white/20 shadow-2xl bg-dark">
+                                <img src="assets/images/kids_theater_hero.jpg" alt="Children performing in colorful costumes on a theater stage during drama workshop" class="w-full h-80 sm:h-96 object-cover object-center transform hover:scale-105 transition-transform duration-700">
+                                
+                                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-4 left-4 right-4 bg-white/10 backdrop-blur-md border border-white/20 p-3.5 rounded-2xl flex items-center justify-between text-white">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-full bg-secondary text-gray-900 flex items-center justify-center font-bold">
+                                            <i data-lucide="award" class="w-5 h-5"></i>
+                                        </div>
+                                        <div>
+                                            <p class="font-bold text-sm">Live Stage Experience</p>
+                                            <p class="text-xs text-gray-300">100% of kids perform on stage</p>
+                                        </div>
                                     </div>
-                                    <h3 class="text-3xl font-bold text-gray-900 dark:text-white">2.5k+</h3>
+                                    <span class="text-xs font-bold text-secondary bg-secondary/20 px-2.5 py-1 rounded-full">Fun Guaranteed</span>
                                 </div>
-                                <p class="text-gray-500 dark:text-gray-400 font-medium">Young Performers</p>
                             </div>
-                            <div>
-                                <div class="flex items-center gap-4 mb-2">
-                                    <div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary-dark">
-                                        <i data-lucide="clapperboard"></i>
-                                    </div>
-                                    <h3 class="text-3xl font-bold text-gray-900 dark:text-white">120+</h3>
+
+                            <!-- Floating Badges for Visual Dynamism -->
+                            <div class="absolute -top-4 -right-4 bg-white dark:bg-dark-card text-gray-900 dark:text-white px-4 py-2.5 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-700 flex items-center gap-2 animate-gentle-bounce">
+                                <span class="text-xl">🌟</span>
+                                <div>
+                                    <p class="text-xs font-bold">4.9/5 Rating</p>
+                                    <p class="text-[10px] text-gray-500 dark:text-gray-400">650+ Happy Parents</p>
                                 </div>
-                                <p class="text-gray-500 dark:text-gray-400 font-medium">Annual Productions</p>
+                            </div>
+
+                            <div class="absolute -bottom-4 -left-4 bg-primary text-white px-4 py-2.5 rounded-2xl shadow-theater border border-primary-light flex items-center gap-2">
+                                <span class="text-xl">🎭</span>
+                                <div>
+                                    <p class="text-xs font-bold">Confidence Boost</p>
+                                    <p class="text-[10px] text-purple-200">No Stage Fright</p>
+                                </div>
                             </div>
                         </div>
                     </div>
+
                 </div>
             </div>
         </section>
 
-        <!-- SECTION 3: Programs by Age -->
-        <section class="py-20 lg:py-24 bg-gray-50 dark:bg-[#0b1120] spotlight">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- ==========================================
+             SECTION 2: HOW OUR WORKSHOPS WORK & PARTICIPATION
+             ========================================== -->
+        <section id="how-it-works" class="py-20 lg:py-24 bg-white dark:bg-dark relative border-b border-gray-100 dark:border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
-                    <h2 class="font-display text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">Programs Tailored for <span class="text-primary">Every Stage</span></h2>
-                    <p class="text-gray-600 dark:text-gray-400 text-lg">From their first steps on stage to advanced character development, we have the perfect program for your child's age and experience level.</p>
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary dark:bg-primary-dark/40 dark:text-secondary font-bold text-xs uppercase tracking-widest mb-3">
+                        Simple, Joyful & Nurturing
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+                        How the Workshop Works & How Kids Participate
+                    </h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-base sm:text-lg">
+                        We believe theater should be thrilling, not intimidating. Here is the exact step-by-step journey your child experiences from their first hello to their standing ovation!
+                    </p>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 justify-items-center">
-                    <!-- Little Stars -->
-                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden shadow-lg hover-float w-full max-w-md group" data-aos="fade-up" data-aos-delay="0">
-                        <div class="h-48 bg-gradient-to-br from-pink-400 to-secondary relative overflow-hidden flex items-center justify-center">
-                            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?q=80&w=2070&auto=format&fit=crop')] mix-blend-overlay opacity-40 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"></div>
-                            <h3 class="font-display text-4xl font-bold text-white relative z-10 shadow-sm">Little Stars</h3>
-                        </div>
-                        <div class="p-8">
-                            <span class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary-dark dark:bg-primary-dark/30 dark:text-primary-100 text-sm font-bold mb-4">Ages 4–6</span>
-                            <p class="text-gray-600 dark:text-gray-300 mb-6 line-clamp-3">An enchanting introduction to the performing arts. Through imaginative play, storytelling, and creative movement, our youngest performers build confidence and make new friends.</p>
-                            <a href="programs.html" class="flex items-center gap-2 text-primary font-semibold group-hover:text-primary-dark transition-colors">
-                                View Details <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Young Performers -->
-                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden shadow-lg hover-float w-full max-w-md group" data-aos="fade-up" data-aos-delay="100">
-                        <div class="h-48 bg-primary-dark relative overflow-hidden flex items-center justify-center">
-                            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?q=80&w=2070&auto=format&fit=crop')] mix-blend-overlay opacity-40 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"></div>
-                            <h3 class="font-display text-4xl font-bold text-white relative z-10 shadow-sm">Young Performers</h3>
-                        </div>
-                        <div class="p-8">
-                            <span class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary-dark dark:bg-primary-dark/30 dark:text-primary-100 text-sm font-bold mb-4">Ages 7–10</span>
-                            <p class="text-gray-600 dark:text-gray-300 mb-6 line-clamp-3">Dive deeper into character creation, stage presence, and ensemble work. Students learn the fundamentals of acting while preparing for exciting showcase performances.</p>
-                            <a href="programs.html" class="flex items-center gap-2 text-primary font-semibold group-hover:text-primary-dark transition-colors">
-                                View Details <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Junior Actors -->
-                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden shadow-lg hover-float w-full max-w-md group" data-aos="fade-up" data-aos-delay="200">
-                        <div class="h-48 bg-secondary relative overflow-hidden flex items-center justify-center">
-                            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1521337581100-8ca9a73a5f79?q=80&w=2074&auto=format&fit=crop')] mix-blend-overlay opacity-40 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"></div>
-                            <h3 class="font-display text-4xl font-bold text-white relative z-10 shadow-sm">Junior Actors</h3>
-                        </div>
-                        <div class="p-8">
-                            <span class="inline-block px-4 py-1 rounded-full bg-secondary/10 text-secondary-dark dark:bg-secondary-dark/30 dark:text-secondary text-sm font-bold mb-4">Ages 11–14</span>
-                            <p class="text-gray-600 dark:text-gray-300 mb-6 line-clamp-3">For middle schoolers ready to tackle more complex scenes and scripts. Focuses on emotional range, vocal projection, and advanced improvisation techniques.</p>
-                            <a href="programs.html" class="flex items-center gap-2 text-primary font-semibold group-hover:text-primary-dark transition-colors">
-                                View Details <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Teen Stage -->
-                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden shadow-lg hover-float w-full max-w-md group" data-aos="fade-up" data-aos-delay="300">
-                        <div class="h-48 bg-gradient-to-br from-secondary to-amber-600 relative overflow-hidden flex items-center justify-center">
-                            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=2070&auto=format&fit=crop')] mix-blend-overlay opacity-40 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"></div>
-                            <h3 class="font-display text-4xl font-bold text-white relative z-10 shadow-sm">Teen Stage</h3>
-                        </div>
-                        <div class="p-8">
-                            <span class="inline-block px-4 py-1 rounded-full bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300 text-sm font-bold mb-4">Ages 15–18</span>
-                            <p class="text-gray-600 dark:text-gray-300 mb-6 line-clamp-3">A rigorous, pre-professional workshop for teens serious about performing. Includes masterclasses, monologue preparation, and full-scale theatrical productions.</p>
-                            <a href="programs.html" class="flex items-center gap-2 text-primary font-semibold group-hover:text-primary-dark transition-colors">
-                                View Details <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 4: Featured Production -->
-        <section class="py-20 lg:py-24 bg-light dark:bg-dark">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="bg-gray-900 rounded-3xl overflow-hidden shadow-2xl relative" data-aos="flip-up" data-aos-duration="1000">
-                <!-- Background Image -->
-                <div class="absolute inset-0">
-                    <img src="https://images.unsplash.com/photo-1527267207156-f483c616fcb7?q=80&w=2070&auto=format&fit=crop" alt="The Lion King Jr Production" class="w-full h-full object-cover opacity-30 mix-blend-luminosity">
-                    <div class="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/80 to-transparent"></div>
-                </div>
-
-                <div class="relative z-10 p-8 md:p-16 flex flex-col md:flex-row gap-12 items-center">
-                    <div class="flex-1 text-left">
-                        <span class="text-secondary font-bold tracking-widest uppercase text-sm mb-4 block">Featured Past Production</span>
-                        <h2 class="font-display text-4xl md:text-6xl font-bold text-white mb-6">The Magic <br>Forest Tale</h2>
-                        <p class="text-gray-300 text-lg mb-8 max-w-xl">
-                            Our spectacular Spring 2026 showcase featuring 45 talented students from the Junior Actors program. A breathtaking journey of courage, friendship, and spectacular musical numbers.
-                        </p>
-                        
-                        <div class="flex flex-col sm:flex-row gap-8 mb-8">
-                            <div>
-                                <p class="text-gray-400 text-sm uppercase tracking-wide">Lead Cast</p>
-                                <p class="text-white font-medium whitespace-nowrap">Sarah Jenkins, Michael Chang</p>
-                            </div>
-                            <div>
-                                <p class="text-gray-400 text-sm uppercase tracking-wide">Director</p>
-                                <p class="text-white font-medium whitespace-nowrap">Elena Rodriguez</p>
-                            </div>
-                        </div>
-
-                                            </div>
+                <!-- 4 Step Interactive Pathway -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16 items-stretch">
                     
-                    <div class="w-full md:w-1/3">
-                        <div class="border-4 border-white/20 p-2 rounded-lg transform rotate-2 hover:rotate-0 transition-transform duration-500 bg-white/5 backdrop-blur-sm">
-                            <img src="assets/images/magic-forest-poster.jpg" alt="Production Poster" class="w-full rounded shadow-xl">
+                    <!-- Step 1 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-7 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float relative group flex flex-col h-full justify-between" data-aos="fade-up" data-aos-delay="0">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-primary text-white flex items-center justify-center font-bold text-xl shadow-theater mb-6 group-hover:scale-110 transition-transform">
+                                1
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-primary dark:text-secondary block mb-1">Step 1 • Welcome</span>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Choose Age & Sign Up</h3>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                                Select your child's age group (ages 4 to 16) and convenient weekend venue. Zero auditions or prior acting experience are required—all children are celebrated!
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-4 text-xs text-primary dark:text-secondary font-semibold flex items-center gap-1.5 border-t border-gray-200/50 dark:border-gray-800/50">
+                            <i data-lucide="check" class="w-4 h-4 shrink-0"></i> <span>Instant Online Confirmation</span>
                         </div>
                     </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-7 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float relative group flex flex-col h-full justify-between" data-aos="fade-up" data-aos-delay="100">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-secondary text-gray-900 flex items-center justify-center font-bold text-xl shadow-gold mb-6 group-hover:scale-110 transition-transform">
+                                2
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-secondary block mb-1">Step 2 • Warm-Ups</span>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Imagination & Voice Games</h3>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                                Workshops begin with dynamic physical warm-ups, silly voice exercises, and improv icebreakers. Shy kids immediately open up in our giggly, supportive circle.
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-4 text-xs text-amber-600 dark:text-secondary font-semibold flex items-center gap-1.5 border-t border-gray-200/50 dark:border-gray-800/50">
+                            <i data-lucide="check" class="w-4 h-4 shrink-0"></i> <span>Shyness Melts Away in Minutes</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-7 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float relative group flex flex-col h-full justify-between" data-aos="fade-up" data-aos-delay="200">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-accent-rose text-white flex items-center justify-center font-bold text-xl shadow-md mb-6 group-hover:scale-110 transition-transform">
+                                3
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-accent-rose block mb-1">Step 3 • Creative Action</span>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Role-Play & Costumes</h3>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                                Kids explore whimsical characters, authentic costumes, stage props, and collaborative skits. They rehearse with supportive peers and discover expressiveness.
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-4 text-xs text-accent-rose font-semibold flex items-center gap-1.5 border-t border-gray-200/50 dark:border-gray-800/50">
+                            <i data-lucide="check" class="w-4 h-4 shrink-0"></i> <span>Costumes & Props Provided</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-7 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float relative group flex flex-col h-full justify-between" data-aos="fade-up" data-aos-delay="300">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-primary to-secondary text-white flex items-center justify-center font-bold text-xl shadow-theater mb-6 group-hover:scale-110 transition-transform">
+                                4
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-primary dark:text-secondary block mb-1">Step 4 • The Finale</span>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Grand Stage Showcase</h3>
+                            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                                On the final session, parents, siblings, and friends are invited to the auditorium! Kids perform on a real stage under warm lights, receiving certificates and cheers.
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-4 text-xs text-primary dark:text-secondary font-semibold flex items-center gap-1.5 border-t border-gray-200/50 dark:border-gray-800/50">
+                            <i data-lucide="check" class="w-4 h-4 shrink-0"></i> <span>Free Admission for Family</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Parents FAQ / Participation Guide Callout -->
+                <div class="bg-gradient-to-r from-primary/10 via-amber-500/10 to-primary/10 dark:from-primary/20 dark:via-dark-card dark:to-primary/20 p-8 rounded-3xl border border-primary/20 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="flex items-center gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-primary text-white flex items-center justify-center shrink-0">
+                            <i data-lucide="smile" class="w-8 h-8 text-secondary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900 dark:text-white mb-1">What Should Your Child Bring?</h4>
+                            <p class="text-sm text-gray-600 dark:text-gray-300">
+                                Just comfortable clothes, indoor footwear, and a water bottle! We provide all scripts, colorful props, hats, stage costumes, and healthy snacks.
+                            </p>
+                        </div>
+                    </div>
+                    <a href="#book-workshop" class="shrink-0 px-6 py-3 bg-primary hover:bg-primary-dark text-white rounded-full font-bold text-sm shadow-md transition-all hover:scale-105">
+                        Register Your Child Now
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- SECTION 5: Why Kids Love Theater -->
-        <section class="py-20 lg:py-24 bg-gray-50 dark:bg-dark-card border-t border-gray-200 dark:border-gray-800">
+        <!-- ==========================================
+             SECTION 3: AGE GROUPS & DRAMA CATEGORIES
+             ========================================== -->
+        <section id="age-groups" class="py-20 lg:py-24 bg-gray-50 dark:bg-[#0b1120] relative">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-down">
-                    <h2 class="font-display text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">Beyond the <span class="text-secondary-dark">Curtain</span></h2>
-                    <p class="text-gray-600 dark:text-gray-400 text-lg">Theater education provides benefits that extend far beyond the stage, shaping well-rounded, confident individuals.</p>
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-secondary/20 text-secondary-dark dark:text-secondary font-bold text-xs uppercase tracking-widest mb-3">
+                        Developmentally Tailored Curriculum
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+                        Available Age Groups & Drama Categories
+                    </h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-base sm:text-lg">
+                        Every developmental milestone requires a tailored approach. Explore our specialized age groups and core drama disciplines designed to ignite every child's passion.
+                    </p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 [&>*:nth-child(3):last-child]:md:col-span-2 [&>*:nth-child(3):last-child]:md:w-1/2 [&>*:nth-child(3):last-child]:md:mx-auto [&>*:nth-child(3):last-child]:lg:col-span-1 [&>*:nth-child(3):last-child]:lg:w-full">
-                    <!-- Feature Blocks -->
-                    <div class="bg-white dark:bg-dark p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all group border border-gray-100 dark:border-gray-800 hover:border-primary/50" data-aos="zoom-in" data-aos-delay="0">
-                        <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform group-hover:bg-primary group-hover:text-white">
-                            <i data-lucide="smile" class="w-7 h-7"></i>
+                <!-- Drama Categories Chips / Highlights -->
+                <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-12" data-aos="fade-up">
+                    <span class="px-4 py-2 rounded-full bg-white dark:bg-dark-card border border-primary/30 text-primary dark:text-secondary text-sm font-bold shadow-sm flex items-center gap-2">
+                        🎭 Character Acting & Role-Play
+                    </span>
+                    <span class="px-4 py-2 rounded-full bg-white dark:bg-dark-card border border-secondary/40 text-amber-700 dark:text-amber-300 text-sm font-bold shadow-sm flex items-center gap-2">
+                        🎶 Musical Theater & Vocal Expression
+                    </span>
+                    <span class="px-4 py-2 rounded-full bg-white dark:bg-dark-card border border-rose-300 text-rose-600 dark:text-rose-400 text-sm font-bold shadow-sm flex items-center gap-2">
+                        🎪 Improv Comedy & Spontaneous Games
+                    </span>
+                    <span class="px-4 py-2 rounded-full bg-white dark:bg-dark-card border border-teal-300 text-teal-700 dark:text-teal-300 text-sm font-bold shadow-sm flex items-center gap-2">
+                        🪄 Puppetry, Masks & Storytelling
+                    </span>
+                </div>
+
+                <!-- Age Groups 4 Column Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Group 1: Ages 4-6 -->
+                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden border border-gray-200 dark:border-gray-800 shadow-lg hover-float flex flex-col group" data-aos="fade-up" data-aos-delay="0">
+                        <div class="h-44 bg-gradient-to-br from-rose-400 via-pink-500 to-amber-400 p-6 flex flex-col justify-between relative overflow-hidden text-white">
+                            <div class="flex justify-between items-start">
+                                <span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wide">Ages 4–6</span>
+                                <span class="text-2xl">🧚</span>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-2xl font-bold">Sparklings</h3>
+                                <p class="text-xs text-white/90">Fairy Tales & Creative Play</p>
+                            </div>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Confidence Building</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Performing helps children overcome shyness and believe in their own abilities, translating to success in all areas of life.</p>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <p class="text-sm text-gray-600 dark:text-gray-300 mb-5 leading-relaxed">
+                                A gentle, magical introduction to theater. Children use animal puppets, fairy tale songs, and movement games to make friends and conquer early shyness.
+                            </p>
+                            <div class="space-y-2 mb-6 text-xs text-gray-500 dark:text-gray-400">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="clock" class="w-4 h-4 text-primary"></i> 60 Min Sessions
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="users" class="w-4 h-4 text-primary"></i> 1:6 Teacher Ratio
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="sparkles" class="w-4 h-4 text-secondary"></i> Mini Showcase Finale
+                                </div>
+                            </div>
+                            <div class="mt-auto">
+                                <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 rounded-xl bg-primary/10 hover:bg-primary text-primary hover:text-white font-bold text-sm transition-colors">
+                                    Book Sparklings (4–6)
+                                </a>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="bg-white dark:bg-dark p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all group border border-gray-100 dark:border-gray-800 hover:border-primary/50" data-aos="zoom-in" data-aos-delay="100">
-                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary-dark mb-6 group-hover:scale-110 transition-transform group-hover:bg-secondary group-hover:text-gray-900">
-                            <i data-lucide="palette" class="w-7 h-7"></i>
+                    <!-- Group 2: Ages 7-10 -->
+                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden border-2 border-primary/30 dark:border-primary/50 shadow-xl hover-float flex flex-col group relative" data-aos="fade-up" data-aos-delay="100">
+                        <div class="absolute top-2 right-2 z-10 bg-secondary text-gray-950 text-[10px] font-black uppercase px-2.5 py-1 rounded-full shadow-md">
+                            Most Popular
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Creative Expression</h3>
-                        <p class="text-gray-600 dark:text-gray-400">A safe space for kids to explore emotions, think outside the box, and express their unique perspectives through art.</p>
+                        <div class="h-44 bg-gradient-to-br from-primary to-purple-800 p-6 flex flex-col justify-between relative overflow-hidden text-white">
+                            <div class="flex justify-between items-start">
+                                <span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wide">Ages 7–10</span>
+                                <span class="text-2xl">🎭</span>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-2xl font-bold">Young Players</h3>
+                                <p class="text-xs text-purple-200">Acting, Dialogue & Improv</p>
+                            </div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <p class="text-sm text-gray-600 dark:text-gray-300 mb-5 leading-relaxed">
+                                Kids learn character voices, comedic timing, stage blocking, and fast-paced improv games. Great for building vocal projection and classroom leadership.
+                            </p>
+                            <div class="space-y-2 mb-6 text-xs text-gray-500 dark:text-gray-400">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="clock" class="w-4 h-4 text-primary"></i> 90 Min Sessions
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="users" class="w-4 h-4 text-primary"></i> 1:8 Teacher Ratio
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="star" class="w-4 h-4 text-secondary"></i> Full Stage Production
+                                </div>
+                            </div>
+                            <div class="mt-auto">
+                                <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 rounded-xl bg-primary text-white hover:bg-primary-dark font-bold text-sm transition-colors shadow-theater">
+                                    Book Players (7–10)
+                                </a>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="bg-white dark:bg-dark p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all group border border-gray-100 dark:border-gray-800 hover:border-primary/50" data-aos="zoom-in" data-aos-delay="200">
-                        <div class="w-14 h-14 bg-secondary/10 dark:bg-secondary-dark/30 rounded-xl flex items-center justify-center text-secondary-dark dark:text-secondary mb-6 group-hover:scale-110 transition-transform group-hover:bg-secondary group-hover:text-white">
-                            <i data-lucide="users" class="w-7 h-7"></i>
+                    <!-- Group 3: Ages 11-13 -->
+                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden border border-gray-200 dark:border-gray-800 shadow-lg hover-float flex flex-col group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="h-44 bg-gradient-to-br from-amber-500 to-secondary-dark p-6 flex flex-col justify-between relative overflow-hidden text-gray-950">
+                            <div class="flex justify-between items-start">
+                                <span class="bg-black/10 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wide">Ages 11–13</span>
+                                <span class="text-2xl">🌟</span>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-2xl font-bold">Stage Crafters</h3>
+                                <p class="text-xs text-gray-900 font-semibold">Musical Theater & Scenes</p>
+                            </div>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Teamwork</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Theater is entirely collaborative. Students learn to rely on each other, listen actively, and work towards a common goal.</p>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <p class="text-sm text-gray-600 dark:text-gray-300 mb-5 leading-relaxed">
+                                Students dive into two-person scenes, musical choreography, script writing, and ensemble dynamics. Builds deep empathy, focus, and public speaking grit.
+                            </p>
+                            <div class="space-y-2 mb-6 text-xs text-gray-500 dark:text-gray-400">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="clock" class="w-4 h-4 text-primary"></i> 2 Hour Sessions
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="users" class="w-4 h-4 text-primary"></i> 1:8 Teacher Ratio
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="mic" class="w-4 h-4 text-secondary"></i> Microphones & Lighting
+                                </div>
+                            </div>
+                            <div class="mt-auto">
+                                <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 rounded-xl bg-secondary hover:bg-amber-400 text-gray-950 font-bold text-sm transition-colors shadow-sm">
+                                    Book Crafters (11–13)
+                                </a>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="bg-white dark:bg-dark p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all group border border-gray-100 dark:border-gray-800 hover:border-primary/50" data-aos="zoom-in" data-aos-delay="300">
-                        <div class="w-14 h-14 bg-primary/10 dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary dark:text-primary-100 mb-6 group-hover:scale-110 transition-transform group-hover:bg-primary group-hover:text-white">
-                            <i data-lucide="mic" class="w-7 h-7"></i>
+                    <!-- Group 4: Ages 14-16 -->
+                    <div class="bg-white dark:bg-dark-card rounded-3xl overflow-hidden border border-gray-200 dark:border-gray-800 shadow-lg hover-float flex flex-col group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="h-44 bg-gradient-to-br from-indigo-700 via-purple-900 to-dark p-6 flex flex-col justify-between relative overflow-hidden text-white">
+                            <div class="flex justify-between items-start">
+                                <span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wide">Ages 14–16</span>
+                                <span class="text-2xl">🎬</span>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-2xl font-bold">Teen Spotlight</h3>
+                                <p class="text-xs text-gray-300">Monologues & Directing</p>
+                            </div>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Public Speaking</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Learning voice projection and articulation helps children communicate clearly and effectively in front of any audience.</p>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <p class="text-sm text-gray-600 dark:text-gray-300 mb-5 leading-relaxed">
+                                Advanced dramatic training featuring audition masterclasses, monologue mastery, emotional depth, and student-directed short plays. Prepares for school auditions.
+                            </p>
+                            <div class="space-y-2 mb-6 text-xs text-gray-500 dark:text-gray-400">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="clock" class="w-4 h-4 text-primary"></i> 2.5 Hour Sessions
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="users" class="w-4 h-4 text-primary"></i> 1:10 Teacher Ratio
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="clapperboard" class="w-4 h-4 text-secondary"></i> Showreel Recording
+                                </div>
+                            </div>
+                            <div class="mt-auto">
+                                <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 rounded-xl bg-primary/10 hover:bg-primary text-primary hover:text-white font-bold text-sm transition-colors">
+                                    Book Spotlight (14–16)
+                                </a>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="bg-white dark:bg-dark p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all group border border-gray-100 dark:border-gray-800 hover:border-primary/50" data-aos="zoom-in" data-aos-delay="400">
-                        <div class="w-14 h-14 bg-primary/10 dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary dark:text-primary-100 mb-6 group-hover:scale-110 transition-transform group-hover:bg-primary group-hover:text-white">
-                            <i data-lucide="star" class="w-7 h-7"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Stage Skills</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Professional training in blocking, memorization, spatial awareness, and stage etiquette from industry experts.</p>
-                    </div>
-
-                    <div class="bg-white dark:bg-dark p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all group border border-gray-100 dark:border-gray-800 hover:border-primary/50" data-aos="zoom-in" data-aos-delay="500">
-                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary-dark mb-6 group-hover:scale-110 transition-transform group-hover:bg-secondary group-hover:text-white">
-                            <i data-lucide="sparkles" class="w-7 h-7"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Imagination</h3>
-                        <p class="text-gray-600 dark:text-gray-400">We nurture creativity, encouraging students to invent, envision, and fully inhabit wildly different worlds and characters.</p>
-                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- SECTION 6: Upcoming Performance CTA -->
-        <section class="relative py-20 lg:py-24 overflow-hidden bg-primary-dark">
-            <div class="absolute inset-0 opacity-20">
-                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop" alt="Theater curtain" class="w-full h-full object-cover">
+        <!-- ==========================================
+             SECTION 4: BENEFITS OF JOINING & ENGAGING ACTIVITIES
+             ========================================== -->
+        <section id="benefits" class="py-20 lg:py-24 bg-white dark:bg-dark relative border-y border-gray-100 dark:border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary dark:bg-primary-dark/40 dark:text-secondary font-bold text-xs uppercase tracking-widest mb-3">
+                        Holistic Child Development
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+                        Why Parents Love It & What Kids Love Doing
+                    </h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-base sm:text-lg">
+                        Theater equips kids with crucial real-world life skills—confidence, empathy, and resilience—disguised as non-stop imaginative fun.
+                    </p>
+                </div>
+
+                <!-- 2 Column Layout: Benefits & Activities -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+                    
+                    <!-- Left: 4 Core Benefits -->
+                    <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
+                        <h3 class="font-display text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-4">
+                            Lifelong Benefits for Every Child
+                        </h3>
+
+                        <!-- Benefit 1 -->
+                        <div class="flex items-start gap-4 p-5 rounded-2xl bg-gray-50 dark:bg-dark-card border border-gray-200 dark:border-gray-800">
+                            <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 dark:text-white text-base mb-1">Unshakeable Stage & Social Confidence</h4>
+                                <p class="text-sm text-gray-600 dark:text-gray-300">
+                                    Children break free from shyness and self-doubt. They learn to speak up with clarity, make eye contact, and feel proud of who they are.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 2 -->
+                        <div class="flex items-start gap-4 p-5 rounded-2xl bg-gray-50 dark:bg-dark-card border border-gray-200 dark:border-gray-800">
+                            <div class="w-12 h-12 rounded-xl bg-secondary/20 text-secondary-dark flex items-center justify-center shrink-0">
+                                <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 dark:text-white text-base mb-1">Empathy, Kindness & Collaborative Teamwork</h4>
+                                <p class="text-sm text-gray-600 dark:text-gray-300">
+                                    Stepping into another character's shoes expands emotional understanding. Kids learn to listen actively, support cast mates, and celebrate peer success.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 3 -->
+                        <div class="flex items-start gap-4 p-5 rounded-2xl bg-gray-50 dark:bg-dark-card border border-gray-200 dark:border-gray-800">
+                            <div class="w-12 h-12 rounded-xl bg-accent-rose/10 text-accent-rose flex items-center justify-center shrink-0">
+                                <i data-lucide="mic-2" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 dark:text-white text-base mb-1">Clear Articulation & Vocal Projection</h4>
+                                <p class="text-sm text-gray-600 dark:text-gray-300">
+                                    Through breath control and diction games, quiet mumblers learn how to project their voices to the back row without straining or shouting.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 4 -->
+                        <div class="flex items-start gap-4 p-5 rounded-2xl bg-gray-50 dark:bg-dark-card border border-gray-200 dark:border-gray-800">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="lightbulb" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 dark:text-white text-base mb-1">Quick Thinking & Spontaneous Problem Solving</h4>
+                                <p class="text-sm text-gray-600 dark:text-gray-300">
+                                    Improvisation teaches kids that mistakes are just creative plot twists! They develop the cognitive agility to adapt smoothly when unexpected things happen.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Engaging Workshop Activities with High Quality Image -->
+                    <div class="lg:col-span-6" data-aos="fade-left">
+                        <div class="bg-gray-50 dark:bg-dark-card p-6 sm:p-8 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-xl">
+                            <div class="relative rounded-2xl overflow-hidden mb-6 shadow-md">
+                                <img src="assets/images/kids_roleplay_workshop.jpg" alt="Children happily acting and roleplaying in creative theater workshop classroom" class="w-full h-64 sm:h-72 object-cover object-top hover:scale-105 transition-transform duration-500">
+                                <div class="absolute bottom-3 left-3 bg-dark/80 backdrop-blur-md text-white px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5">
+                                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-secondary"></i> Interactive Role-Play in Action
+                                </div>
+                            </div>
+
+                            <h3 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-4">
+                                Favorite Workshop Activities
+                            </h3>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                                <div class="bg-white dark:bg-dark p-4 rounded-xl border border-gray-100 dark:border-gray-800">
+                                    <span class="text-lg mb-1 block">🧰</span>
+                                    <strong class="text-gray-900 dark:text-white block mb-0.5">Mystery Prop Trunk</strong>
+                                    <span class="text-xs text-gray-500 dark:text-gray-400">Picking vintage objects to create 2-minute spontaneous skits.</span>
+                                </div>
+                                <div class="bg-white dark:bg-dark p-4 rounded-xl border border-gray-100 dark:border-gray-800">
+                                    <span class="text-lg mb-1 block">🦁</span>
+                                    <strong class="text-gray-900 dark:text-white block mb-0.5">Voice & Roar Lab</strong>
+                                    <span class="text-xs text-gray-500 dark:text-gray-400">Practicing superhero voices, animal accents, and stage whispers.</span>
+                                </div>
+                                <div class="bg-white dark:bg-dark p-4 rounded-xl border border-gray-100 dark:border-gray-800">
+                                    <span class="text-lg mb-1 block">👑</span>
+                                    <strong class="text-gray-900 dark:text-white block mb-0.5">Costume Transformation</strong>
+                                    <span class="text-xs text-gray-500 dark:text-gray-400">Capes, crowns, and theater masks to bring characters to life.</span>
+                                </div>
+                                <div class="bg-white dark:bg-dark p-4 rounded-xl border border-gray-100 dark:border-gray-800">
+                                    <span class="text-lg mb-1 block">💡</span>
+                                    <strong class="text-gray-900 dark:text-white block mb-0.5">Stage Lights & Sound FX</strong>
+                                    <span class="text-xs text-gray-500 dark:text-gray-400">Learning stage cues, colored spotlights, and theatrical sound magic.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-            
-            <!-- Curtain opening animation lines -->
-            <div class="absolute top-0 left-0 w-1/4 h-full bg-gradient-to-r from-black/60 to-transparent transform -skew-x-12 z-0" data-aos="fade-right" data-aos-duration="1500"></div>
-            <div class="absolute top-0 right-0 w-1/4 h-full bg-gradient-to-l from-black/60 to-transparent transform skew-x-12 z-0" data-aos="fade-left" data-aos-duration="1500"></div>
+        </section>
 
-            <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-secondary text-gray-900 mb-8 shadow-theater animate-bounce">
-                    <i data-lucide="ticket" class="w-10 h-10"></i>
-                </div>
-                <h2 class="font-display text-5xl md:text-6xl font-bold text-white mb-6">Winter Showcase 2026</h2>
-                <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Join us for an unforgettable evening as our talented young performers take the stage. Don't miss the magic!</p>
-                
-                <div class="flex flex-wrap justify-center gap-6 mb-12 text-white">
-                    <div class="bg-white/10 backdrop-blur-md px-6 py-4 rounded-xl border border-white/20">
-                        <i data-lucide="calendar" class="w-6 h-6 mb-2 mx-auto text-secondary"></i>
-                        <p class="font-bold text-xl">Dec 15, 2026</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md px-6 py-4 rounded-xl border border-white/20">
-                        <i data-lucide="clock" class="w-6 h-6 mb-2 mx-auto text-secondary"></i>
-                        <p class="font-bold text-xl">7:00 PM</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md px-6 py-4 rounded-xl border border-white/20">
-                        <i data-lucide="map-pin" class="w-6 h-6 mb-2 mx-auto text-secondary"></i>
-                        <p class="font-bold text-xl">Grand Stage, NY</p>
-                    </div>
+        <!-- ==========================================
+             SECTION 5: PREVIOUS WORKSHOPS, PHOTOS & SUCCESS STORIES
+             ========================================== -->
+        <section id="previous-workshops" class="py-20 lg:py-24 bg-gray-50 dark:bg-[#0b1120] relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary dark:bg-primary-dark/40 dark:text-secondary font-bold text-xs uppercase tracking-widest mb-3">
+                        Proven Track Record of Smiles
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+                        Previous Workshops & Real Transformations
+                    </h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-base sm:text-lg">
+                        Over 120 completed workshops across renowned performing arts venues, nurturing more than 2,500 young storytellers!
+                    </p>
                 </div>
 
-                <a href="upcoming-shows.html" class="inline-block px-10 py-5 bg-white text-primary-dark rounded-full font-bold text-xl hover:bg-gray-100 transition-all shadow-theater hover:scale-105" data-aos="zoom-in" data-aos-delay="200">
-                    Reserve Your Seat
-                </a>
+                <!-- Where Previous Workshops Were Conducted Badges -->
+                <div class="bg-white dark:bg-dark-card p-6 sm:p-8 rounded-3xl border border-gray-200 dark:border-gray-800 mb-14 shadow-sm" data-aos="fade-up">
+                    <h3 class="text-center font-bold text-gray-900 dark:text-white text-base sm:text-lg mb-6 uppercase tracking-wider text-xs">
+                        Notable Venues Where StageSpark Has Hosted Workshops
+                    </h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                        <div class="p-4 rounded-2xl bg-gray-50 dark:bg-dark border border-gray-100 dark:border-gray-800">
+                            <span class="text-primary font-extrabold text-2xl block mb-1">45+</span>
+                            <strong class="text-gray-900 dark:text-white text-sm block">Manhattan Youth Arts</strong>
+                            <span class="text-xs text-gray-500">New York, NY</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-gray-50 dark:bg-dark border border-gray-100 dark:border-gray-800">
+                            <span class="text-secondary-dark dark:text-secondary font-extrabold text-2xl block mb-1">38+</span>
+                            <strong class="text-gray-900 dark:text-white text-sm block">Brooklyn Playhouse</strong>
+                            <span class="text-xs text-gray-500">Brooklyn, NY</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-gray-50 dark:bg-dark border border-gray-100 dark:border-gray-800">
+                            <span class="text-accent-rose font-extrabold text-2xl block mb-1">26+</span>
+                            <strong class="text-gray-900 dark:text-white text-sm block">Queens Cultural Center</strong>
+                            <span class="text-xs text-gray-500">Astoria, NY</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-gray-50 dark:bg-dark border border-gray-100 dark:border-gray-800">
+                            <span class="text-teal-600 dark:text-teal-400 font-extrabold text-2xl block mb-1">18+</span>
+                            <strong class="text-gray-900 dark:text-white text-sm block">Jersey City Annex</strong>
+                            <span class="text-xs text-gray-500">Jersey City, NJ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Showcase Photo Gallery featuring real kids on stage -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-14">
+                    
+                    <!-- Large Featured Showcase Photo -->
+                    <div class="md:col-span-8 group relative rounded-3xl overflow-hidden shadow-xl" data-aos="fade-right">
+                        <img src="assets/images/kids_stage_showcase.jpg" alt="Kids taking a bow on theater stage with purple curtains and audience applauding" class="w-full h-80 sm:h-96 object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <span class="bg-secondary text-gray-950 font-bold text-xs uppercase px-3 py-1 rounded-full mb-2 inline-block">Grand Showcase 2026</span>
+                            <h4 class="font-display text-2xl sm:text-3xl font-bold mb-1">Standing Ovation Curtain Call</h4>
+                            <p class="text-sm text-gray-200">Our Young Players taking their proud bow after performing 'Wonders of the Heart' to a packed auditorium of cheering families.</p>
+                        </div>
+                    </div>
+
+                    <!-- Right Column Past Production Highlight -->
+                    <div class="md:col-span-4 flex flex-col gap-6" data-aos="fade-left">
+                        <div class="relative rounded-3xl overflow-hidden shadow-lg group h-44 sm:h-48">
+                            <img src="assets/images/magic-forest-poster.jpg" alt="The Magic Forest Showcase Poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent"></div>
+                            <div class="absolute bottom-3 left-4 text-white">
+                                <p class="text-xs font-bold text-secondary uppercase">Spring Season Hit</p>
+                                <p class="font-bold text-sm">The Magic Forest Tale</p>
+                            </div>
+                        </div>
+
+                        <div class="relative rounded-3xl overflow-hidden shadow-lg group h-44 sm:h-48">
+                            <img src="assets/images/gallery-hero.jpg" alt="Rehearsal and creative acting games" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent"></div>
+                            <div class="absolute bottom-3 left-4 text-white">
+                                <p class="text-xs font-bold text-purple-300 uppercase">Classroom Memories</p>
+                                <p class="font-bold text-sm">Costume & Rehearsal Day</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 3 Inspiring Student Success Stories -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                    <!-- Story 1 -->
+                    <div class="bg-white dark:bg-dark-card p-6 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-sm flex flex-col h-full justify-between" data-aos="zoom-in" data-aos-delay="0">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <img src="https://i.pravatar.cc/150?img=4" alt="Liam" class="w-12 h-12 rounded-full object-cover shrink-0 ring-2 ring-primary/20 shadow-sm">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 dark:text-white">Liam, Age 8</h4>
+                                    <span class="text-xs text-primary font-semibold">Young Players Alum</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 italic mb-4 leading-relaxed">
+                                "Liam used to hide behind my coat at birthday parties. After 6 weeks at StageSpark, he volunteered to deliver the welcome speech at his elementary school assembly!"
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800/80">
+                            <span class="text-xs text-gray-400 font-medium block">Overcame extreme stage shyness</span>
+                        </div>
+                    </div>
+
+                    <!-- Story 2 -->
+                    <div class="bg-white dark:bg-dark-card p-6 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-sm flex flex-col h-full justify-between" data-aos="zoom-in" data-aos-delay="100">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=200&auto=format&fit=crop" alt="Maya" class="w-12 h-12 rounded-full object-cover shrink-0 ring-2 ring-secondary/40 shadow-sm">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 dark:text-white">Maya, Age 11</h4>
+                                    <span class="text-xs text-amber-600 dark:text-secondary font-semibold">Stage Crafters Alum</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 italic mb-4 leading-relaxed">
+                                "Maya found her voice and her tribe here. The instructors treated every single child with immense patience and encouraged her to write her very own monologue."
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800/80">
+                            <span class="text-xs text-gray-400 font-medium block">Discovered passion for musical theater</span>
+                        </div>
+                    </div>
+
+                    <!-- Story 3 -->
+                    <div class="bg-white dark:bg-dark-card p-6 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-sm flex flex-col h-full justify-between" data-aos="zoom-in" data-aos-delay="200">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <img src="https://i.pravatar.cc/150?img=2" alt="Lucas" class="w-12 h-12 rounded-full object-cover shrink-0 ring-2 ring-accent-rose/30 shadow-sm">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 dark:text-white">Lucas, Age 5</h4>
+                                    <span class="text-xs text-accent-rose font-semibold">Sparklings Alum</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 italic mb-4 leading-relaxed">
+                                "He looks forward to Saturday mornings all week long. He comes home acting out little dragon stories and singing songs with boundless energy and joy."
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800/80">
+                            <span class="text-xs text-gray-400 font-medium block">Built early social skills & vocabulary</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 6: UPCOMING LOCATIONS & VENUES + PARENT TESTIMONIALS
+             ========================================== -->
+        <section id="upcoming-locations" class="py-20 lg:py-24 bg-white dark:bg-dark relative border-b border-gray-100 dark:border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary dark:bg-primary-dark/40 dark:text-secondary font-bold text-xs uppercase tracking-widest mb-3">
+                        Upcoming Fall & Winter 2026 Season
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+                        Upcoming Locations, Venues & Parent Reviews
+                    </h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-base sm:text-lg">
+                        Select a convenient theater studio near you. Batches are limited to 12 students to ensure personalized attention for every child.
+                    </p>
+                </div>
+
+                <!-- Upcoming Venues & Schedule Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                    
+                    <!-- Venue 1 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-6 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float flex flex-col justify-between" data-aos="fade-up" data-aos-delay="0">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 text-xs font-bold px-2.5 py-1 rounded-full">4 Seats Left</span>
+                                <i data-lucide="map-pin" class="w-5 h-5 text-primary"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 dark:text-white text-lg mb-1">Downtown Brooklyn Studio</h3>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mb-4">Atlantic Terminal Center, Studio B</p>
+                            
+                            <div class="space-y-1.5 text-xs text-gray-600 dark:text-gray-300 mb-6">
+                                <p><strong>Starts:</strong> Saturday, Nov 7, 2026</p>
+                                <p><strong>Time:</strong> 10:00 AM – 11:30 AM</p>
+                                <p><strong>Ages:</strong> 4–6 & 7–10 Groups</p>
+                            </div>
+                        </div>
+                        <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 bg-primary text-white rounded-xl text-sm font-bold hover:bg-primary-dark transition-colors shadow-theater">
+                            Reserve Brooklyn Spot
+                        </a>
+                    </div>
+
+                    <!-- Venue 2 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-6 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 text-xs font-bold px-2.5 py-1 rounded-full">6 Seats Left</span>
+                                <i data-lucide="map-pin" class="w-5 h-5 text-secondary-dark"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 dark:text-white text-lg mb-1">Manhattan Stage Annex</h3>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mb-4">Upper West Side Arts Pavilion</p>
+                            
+                            <div class="space-y-1.5 text-xs text-gray-600 dark:text-gray-300 mb-6">
+                                <p><strong>Starts:</strong> Sunday, Nov 8, 2026</p>
+                                <p><strong>Time:</strong> 1:00 PM – 2:30 PM</p>
+                                <p><strong>Ages:</strong> 7–10 & 11–13 Groups</p>
+                            </div>
+                        </div>
+                        <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 bg-primary text-white rounded-xl text-sm font-bold hover:bg-primary-dark transition-colors shadow-theater">
+                            Reserve Manhattan Spot
+                        </a>
+                    </div>
+
+                    <!-- Venue 3 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-6 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300 text-xs font-bold px-2.5 py-1 rounded-full">3 Seats Left</span>
+                                <i data-lucide="map-pin" class="w-5 h-5 text-accent-rose"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 dark:text-white text-lg mb-1">Queens Family Playhouse</h3>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mb-4">Astoria Performing Arts Studio</p>
+                            
+                            <div class="space-y-1.5 text-xs text-gray-600 dark:text-gray-300 mb-6">
+                                <p><strong>Starts:</strong> Saturday, Nov 14, 2026</p>
+                                <p><strong>Time:</strong> 11:30 AM – 1:00 PM</p>
+                                <p><strong>Ages:</strong> 4–6 & 7–10 Groups</p>
+                            </div>
+                        </div>
+                        <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 bg-primary text-white rounded-xl text-sm font-bold hover:bg-primary-dark transition-colors shadow-theater">
+                            Reserve Queens Spot
+                        </a>
+                    </div>
+
+                    <!-- Venue 4 -->
+                    <div class="bg-gray-50 dark:bg-dark-card p-6 rounded-3xl border border-gray-200 dark:border-gray-800 hover-float flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs font-bold px-2.5 py-1 rounded-full">5 Seats Left</span>
+                                <i data-lucide="map-pin" class="w-5 h-5 text-indigo-600"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 dark:text-white text-lg mb-1">Jersey City Arts Center</h3>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mb-4">Newark Ave Theatrical Loft</p>
+                            
+                            <div class="space-y-1.5 text-xs text-gray-600 dark:text-gray-300 mb-6">
+                                <p><strong>Starts:</strong> Sunday, Nov 15, 2026</p>
+                                <p><strong>Time:</strong> 2:00 PM – 4:30 PM</p>
+                                <p><strong>Ages:</strong> 11–13 & 14–16 Groups</p>
+                            </div>
+                        </div>
+                        <a href="#book-workshop" class="block w-full text-center py-2.5 px-4 bg-primary text-white rounded-xl text-sm font-bold hover:bg-primary-dark transition-colors shadow-theater">
+                            Reserve Jersey City Spot
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Verified Parent Testimonials -->
+                <div class="bg-gradient-to-br from-primary/5 via-amber-500/5 to-purple-600/5 dark:from-dark-card dark:to-dark p-8 sm:p-12 rounded-3xl border border-gray-200 dark:border-gray-800">
+                    <div class="text-center max-w-2xl mx-auto mb-10">
+                        <span class="text-xs font-bold uppercase tracking-widest text-primary dark:text-secondary block mb-1">Verified Feedback</span>
+                        <h3 class="font-display text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">What Parents Are Saying</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                        <div class="bg-white dark:bg-dark p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col h-full justify-between">
+                            <div>
+                                <div class="flex items-center gap-1 text-secondary mb-3">
+                                    ★★★★★
+                                </div>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm mb-4 leading-relaxed">
+                                    "The mentors are so compassionate! My daughter was terrified of raising her hand at school. After 4 weeks here, she auditioned for her school play and got the lead."
+                                </p>
+                            </div>
+                            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800/80 flex items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=120&auto=format&fit=crop" alt="Sarah Mitchell" class="w-10 h-10 rounded-full object-cover shrink-0 ring-2 ring-primary/20 shadow-sm">
+                                <div>
+                                    <strong class="text-gray-900 dark:text-white text-sm block">Sarah Mitchell</strong>
+                                    <span class="text-xs text-gray-500">Mom of Chloe (Age 8) • Brooklyn</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white dark:bg-dark p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col h-full justify-between">
+                            <div>
+                                <div class="flex items-center gap-1 text-secondary mb-3">
+                                    ★★★★★
+                                </div>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm mb-4 leading-relaxed">
+                                    "StageSpark isn't about stressful line memorization; it's about pure joyous creativity. The final showcase brought tears to our eyes. Simply phenomenal!"
+                                </p>
+                            </div>
+                            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800/80 flex items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=120&auto=format&fit=crop" alt="David & Marcus Thornton" class="w-10 h-10 rounded-full object-cover shrink-0 ring-2 ring-secondary/40 shadow-sm">
+                                <div>
+                                    <strong class="text-gray-900 dark:text-white text-sm block">David & Marcus Thornton</strong>
+                                    <span class="text-xs text-gray-500">Parents of Eli (Age 10) • Manhattan</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white dark:bg-dark p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col h-full justify-between">
+                            <div>
+                                <div class="flex items-center gap-1 text-secondary mb-3">
+                                    ★★★★★
+                                </div>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm mb-4 leading-relaxed">
+                                    "Unbeatable teacher-to-student ratio. With only 8 kids per instructor, our son received continuous encouragement and personalized guidance every single week."
+                                </p>
+                            </div>
+                            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800/80 flex items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=120&auto=format&fit=crop" alt="Priya Ramanathan" class="w-10 h-10 rounded-full object-cover shrink-0 ring-2 ring-purple-300 shadow-sm">
+                                <div>
+                                    <strong class="text-gray-900 dark:text-white text-sm block">Priya Ramanathan</strong>
+                                    <span class="text-xs text-gray-500">Mom of Ryan (Age 6) • Queens</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 7: CLEAR "BOOK A WORKSHOP" CTA & REGISTRATION
+             ========================================== -->
+        <section id="book-workshop" class="py-20 lg:py-24 bg-gradient-to-br from-primary-dark via-primary to-purple-950 text-white relative spotlight overflow-hidden">
+            <!-- Decorative Backdrops -->
+            <div class="absolute inset-0 opacity-15 pointer-events-none">
+                <img src="assets/images/hero-bg.jpg" alt="Theater background" class="w-full h-full object-cover">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Value Proposition & Trust Badges -->
+                    <div class="lg:col-span-6" data-aos="fade-right">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-secondary text-xs uppercase font-extrabold tracking-widest mb-4">
+                            Instant Online Reservation 🎟️
+                        </span>
+                        
+                        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight mb-6">
+                            Give Your Child the Gift of <br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-amber-300">Confidence & Stage Joy!</span>
+                        </h2>
+
+                        <p class="text-gray-200 text-base sm:text-lg mb-8 leading-relaxed">
+                            Reserve a spot in our upcoming workshop in under two minutes. No audition required, and every session includes a 100% happiness satisfaction guarantee.
+                        </p>
+
+                        <!-- Guarantee Points -->
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-secondary text-gray-950 flex items-center justify-center shrink-0">
+                                    <i data-lucide="check" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-sm font-medium">100% Money-Back Guarantee after the 1st session if not thrilled</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-secondary text-gray-950 flex items-center justify-center shrink-0">
+                                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-sm font-medium">All instructors are background-checked & child-safety certified</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-secondary text-gray-950 flex items-center justify-center shrink-0">
+                                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-sm font-medium">Free family admission tickets for the final stage showcase</span>
+                            </div>
+                        </div>
+
+                        <!-- Direct Help Contact -->
+                        <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 inline-flex items-center gap-4">
+                            <i data-lucide="phone-call" class="w-6 h-6 text-secondary"></i>
+                            <div>
+                                <p class="text-xs text-gray-300">Need help choosing the right group?</p>
+                                <p class="font-bold text-white text-sm">Call Our Advisors: (555) 782-4377</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Interactive Booking Form -->
+                    <div class="lg:col-span-6" data-aos="fade-left">
+                        <div class="bg-white dark:bg-dark-card text-gray-900 dark:text-white p-8 sm:p-10 rounded-3xl shadow-2xl border border-white/20">
+                            <h3 class="font-display text-2xl font-bold mb-2 text-gray-900 dark:text-white">
+                                Reserve a Workshop Session
+                            </h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 mb-6">
+                                Fill out the details below. We'll hold your child's spot and send full orientation materials immediately.
+                            </p>
+
+                            <form id="workshop-booking-form" class="space-y-5">
+                                <!-- Age Group Selector Pills -->
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300 mb-2">
+                                        1. Select Child's Age Group
+                                    </label>
+                                    <input type="hidden" id="booking-age-input" value="Young Players (Ages 7–10)">
+                                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                                        <button type="button" class="age-select-btn text-xs font-bold py-2.5 px-2 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-primary transition-colors bg-white dark:bg-dark-card text-gray-700 dark:text-gray-200" data-age="Sparklings (Ages 4–6)">
+                                            Ages 4–6
+                                        </button>
+                                        <button type="button" class="age-select-btn text-xs font-bold py-2.5 px-2 rounded-xl border border-primary bg-primary text-white shadow-md transition-colors" data-age="Young Players (Ages 7–10)">
+                                            Ages 7–10
+                                        </button>
+                                        <button type="button" class="age-select-btn text-xs font-bold py-2.5 px-2 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-primary transition-colors bg-white dark:bg-dark-card text-gray-700 dark:text-gray-200" data-age="Stage Crafters (Ages 11–13)">
+                                            Ages 11–13
+                                        </button>
+                                        <button type="button" class="age-select-btn text-xs font-bold py-2.5 px-2 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-primary transition-colors bg-white dark:bg-dark-card text-gray-700 dark:text-gray-200" data-age="Teen Spotlight (Ages 14–16)">
+                                            Ages 14–16
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Preferred Venue -->
+                                <div>
+                                    <label for="booking-venue" class="block text-xs font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300 mb-1.5">
+                                        2. Select Workshop Venue & City
+                                    </label>
+                                    <select id="booking-venue" required class="w-full px-4 py-3 bg-gray-50 dark:bg-dark border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:border-primary text-gray-900 dark:text-white text-sm">
+                                        <option value="Downtown Brooklyn Studio (Saturdays, Nov 7)">Downtown Brooklyn Studio (Saturdays, Nov 7)</option>
+                                        <option value="Manhattan Stage Annex (Sundays, Nov 8)">Manhattan Stage Annex (Sundays, Nov 8)</option>
+                                        <option value="Queens Family Playhouse (Saturdays, Nov 14)">Queens Family Playhouse (Saturdays, Nov 14)</option>
+                                        <option value="Jersey City Arts Center (Sundays, Nov 15)">Jersey City Arts Center (Sundays, Nov 15)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Child Name & Age -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="child-name" class="block text-xs font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300 mb-1.5">
+                                            Child's First Name
+                                        </label>
+                                        <input type="text" id="child-name" required placeholder="e.g. Emma" class="w-full px-4 py-3 bg-gray-50 dark:bg-dark border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:border-primary text-gray-900 dark:text-white text-sm">
+                                    </div>
+                                    <div>
+                                        <label for="parent-name" class="block text-xs font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300 mb-1.5">
+                                            Parent's Full Name
+                                        </label>
+                                        <input type="text" id="parent-name" required placeholder="e.g. Sarah Mitchell" class="w-full px-4 py-3 bg-gray-50 dark:bg-dark border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:border-primary text-gray-900 dark:text-white text-sm">
+                                    </div>
+                                </div>
+
+                                <!-- Contact Info -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="parent-email" class="block text-xs font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300 mb-1.5">
+                                            Parent Email Address
+                                        </label>
+                                        <input type="email" id="parent-email" required placeholder="sarah@example.com" class="w-full px-4 py-3 bg-gray-50 dark:bg-dark border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:border-primary text-gray-900 dark:text-white text-sm">
+                                    </div>
+                                    <div>
+                                        <label for="parent-phone" class="block text-xs font-bold uppercase tracking-wider text-gray-700 dark:text-gray-300 mb-1.5">
+                                            Phone / WhatsApp
+                                        </label>
+                                        <input type="tel" id="parent-phone" required placeholder="(555) 019-2834" class="w-full px-4 py-3 bg-gray-50 dark:bg-dark border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:border-primary text-gray-900 dark:text-white text-sm">
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <button type="submit" id="submit-booking-btn" class="w-full py-4 px-6 bg-gradient-to-r from-secondary to-amber-500 hover:from-amber-400 hover:to-secondary text-gray-950 font-extrabold rounded-xl transition-all shadow-gold hover:scale-[1.02] flex items-center justify-center gap-2 text-base mt-2">
+                                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                                    Confirm Workshop Reservation 🎟️
+                                </button>
+                                <p class="text-center text-[11px] text-gray-500 dark:text-gray-400">
+                                    🔒 No upfront charge required today. Free cancellation up to 48h before the first session.
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
             </div>
         </section>
     </main>
 
+    <!-- INTERACTIVE BOOKING CONFIRMATION MODAL -->
+    <div id="booking-confirmation-modal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-white dark:bg-dark-card max-w-md w-full rounded-3xl p-8 border border-gray-200 dark:border-gray-800 shadow-2xl text-center" data-aos="zoom-in">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 dark:bg-emerald-900/40 dark:text-emerald-300 mx-auto flex items-center justify-center mb-4">
+                <i data-lucide="check-circle" class="w-10 h-10"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-2">Spot Reserved! 🎉</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300 mb-6">
+                Congratulations! We are thrilled to welcome your young star to the StageSpark family. A confirmation email and orientation packet has been sent to your inbox.
+            </p>
+            <div id="modal-booking-summary" class="mb-6"></div>
+            <button id="close-booking-modal" class="w-full py-3 px-6 bg-primary hover:bg-primary-dark text-white font-bold rounded-xl shadow-theater transition-colors">
+                Awesome, Got It!
+            </button>
+        </div>
+    </div>
+
     <!-- FOOTER -->
-    <footer class="bg-gray-50 dark:bg-dark-card border-t border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 py-16">
+    <footer class="bg-gray-50 dark:bg-dark-card border-t border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 pt-10 pb-4">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
             <!-- Brand -->
             <div>
@@ -379,82 +1116,81 @@
                     </div>
                     <span class="font-display font-bold text-2xl tracking-tight text-gray-900 dark:text-white">StageSpark</span>
                 </a>
-                <p class="text-gray-600 dark:text-gray-400 mb-6">Empowering children through the magic of theater. A premium drama workshop for the stars of tomorrow.</p>
-                <div class="flex gap-4">
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg></a>
+                <p class="text-gray-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
+                    Empowering children ages 4–16 through the joy of theater, creative acting, and confidence-building stage performances.
+                </p>
+                <div class="flex gap-3">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white shadow-sm" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white shadow-sm" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-gray-600 dark:text-gray-300 hover:text-white shadow-sm" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
                 </div>
             </div>
 
-            <!-- Links -->
+            <!-- Quick Links -->
             <div>
-                <h4 class="text-gray-900 dark:text-white font-bold text-lg mb-6">Quick Links</h4>
-                <ul class="space-y-3">
-                    <li><a href="about.html" class="hover:text-primary transition-colors">About Us</a></li>
-                    <li><a href="instructors.html" class="hover:text-primary transition-colors">Our Instructors</a></li>
-                    <li><a href="upcoming-shows.html" class="hover:text-primary transition-colors">Upcoming Shows</a></li>
-                    <li><a href="contact.html" class="hover:text-primary transition-colors">Contact Us</a></li>
+                <h4 class="text-gray-900 dark:text-white font-bold text-base mb-5">Quick Exploration</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#how-it-works" class="hover:text-primary dark:hover:text-secondary transition-colors">How Workshops Work</a></li>
+                    <li><a href="#age-groups" class="hover:text-primary dark:hover:text-secondary transition-colors">Age Groups & Disciplines</a></li>
+                    <li><a href="#benefits" class="hover:text-primary dark:hover:text-secondary transition-colors">Life Skill Benefits</a></li>
+                    <li><a href="#previous-workshops" class="hover:text-primary dark:hover:text-secondary transition-colors">Previous Venues & Gallery</a></li>
+                    <li><a href="#upcoming-locations" class="hover:text-primary dark:hover:text-secondary transition-colors">Upcoming Locations</a></li>
                 </ul>
             </div>
 
             <!-- Programs -->
             <div>
-                <h4 class="text-gray-900 dark:text-white font-bold text-lg mb-6">Our Programs</h4>
-                <ul class="space-y-3">
-                    <li><a href="programs.html" class="hover:text-primary transition-colors">Little Stars (4-6)</a></li>
-                    <li><a href="programs.html" class="hover:text-primary transition-colors">Young Performers (7-10)</a></li>
-                    <li><a href="programs.html" class="hover:text-primary transition-colors">Junior Actors (11-14)</a></li>
-                    <li><a href="programs.html" class="hover:text-primary transition-colors">Teen Stage (15-18)</a></li>
+                <h4 class="text-gray-900 dark:text-white font-bold text-base mb-5">Workshop Batches</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="programs.html" class="hover:text-primary dark:hover:text-secondary transition-colors">Sparklings (Ages 4–6)</a></li>
+                    <li><a href="programs.html" class="hover:text-primary dark:hover:text-secondary transition-colors">Young Players (Ages 7–10)</a></li>
+                    <li><a href="programs.html" class="hover:text-primary dark:hover:text-secondary transition-colors">Stage Crafters (Ages 11–13)</a></li>
+                    <li><a href="programs.html" class="hover:text-primary dark:hover:text-secondary transition-colors">Teen Spotlight (Ages 14–16)</a></li>
+                    <li><a href="upcoming-shows.html" class="hover:text-primary dark:hover:text-secondary transition-colors">Upcoming Showcase Shows</a></li>
                 </ul>
             </div>
 
-            <!-- Newsletter -->
+            <!-- Contact & Help -->
             <div>
-                <h4 class="text-gray-900 dark:text-white font-bold text-lg mb-6">Newsletter</h4>
-                <p class="text-gray-600 dark:text-gray-400 mb-4">Subscribe to receive updates on new programs and upcoming shows.</p>
-                <form class="flex" onsubmit="event.preventDefault();">
-                    <input type="email" placeholder="Email address" class="w-full px-4 py-2 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-l-lg focus:outline-none focus:border-primary text-gray-900 dark:text-white">
-                    <button type="submit" class="bg-primary hover:bg-primary-dark px-4 py-2 rounded-r-lg transition-colors text-white">
-                        <i data-lucide="send" class="w-5 h-5"></i>
-                    </button>
-                </form>
+                <h4 class="text-gray-900 dark:text-white font-bold text-base mb-5">Parent Helpline</h4>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-3">Our friendly team is here to answer any questions about batch placement.</p>
+                <div class="space-y-2 text-sm">
+                    <p class="flex items-center gap-2 text-gray-700 dark:text-gray-200">
+                        <i data-lucide="phone" class="w-4 h-4 text-primary dark:text-secondary"></i> (555) 782-4377
+                    </p>
+                    <p class="flex items-center gap-2 text-gray-700 dark:text-gray-200">
+                        <i data-lucide="mail" class="w-4 h-4 text-primary dark:text-secondary"></i> hello@stagesparkkids.com
+                    </p>
+                    <p class="flex items-center gap-2 text-gray-700 dark:text-gray-200">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-primary dark:text-secondary"></i> Brooklyn, Manhattan & Queens
+                    </p>
+                </div>
             </div>
         </div>
         
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-gray-200 dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-4 border-t border-gray-200 dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
             <p>&copy; 2026 StageSpark Kids Theater & Drama Workshop. All rights reserved.</p>
             <div class="flex items-center gap-6">
                 <a href="#" class="hover:text-primary dark:hover:text-white transition-colors">Privacy Policy</a>
                 <a href="#" class="hover:text-primary dark:hover:text-white transition-colors">Terms of Service</a>
-                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="ml-2 w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-primary hover:text-white dark:hover:bg-primary transition-colors group" title="Back to top">
-                    <i data-lucide="arrow-up" class="w-5 h-5 group-hover:-translate-y-1 transition-transform"></i>
+                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="ml-2 w-8 h-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-primary hover:text-white transition-colors group" title="Back to top" aria-label="Back to top">
+                    <i data-lucide="arrow-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition-transform"></i>
                 </button>
             </div>
         </div>
     </footer>
 
-    <!-- Initialize Icons -->
+    <!-- Initialize Icons & Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
     <script>
         lucide.createIcons();
     </script>
-    <!-- Main Script -->
-    <script src="assets/js/main.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
