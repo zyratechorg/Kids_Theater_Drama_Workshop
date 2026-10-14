@@ -6,21 +6,25 @@ tailwind.config = {
     theme: {
         extend: {
             colors: {
-                primary: '#6b21a8', // Royal Purple
-                'primary-dark': '#4c1d95', // Deep Theater Velvet
-                'primary-light': '#9333ea', // Vibrant Purple
-                'primary-100': '#f3e8ff', // Soft Purple tint
-                secondary: '#fbbf24', // Golden Stage Spotlight
-                'secondary-dark': '#d97706', // Warm Amber
-                'secondary-light': '#fef3c7', // Soft Buttercup Gold
-                'accent-rose': '#f43f5e', // Playful Rose
-                'accent-coral': '#fb7185', // Warm Coral
-                'accent-teal': '#0d9488', // Stage Teal
-                'accent-sky': '#0284c7', // Sky Blue
-                'accent-emerald': '#10b981', // Creative Green
+                // 1. Primary (Royal Purple)
+                primary: '#6b21a8',
+                'primary-dark': '#4c1d95',
+                'primary-light': '#9333ea',
+                'primary-100': '#f3e8ff',
+                // 2. Secondary (Stage Gold & Amber)
+                secondary: '#fbbf24',
+                'secondary-dark': '#d97706',
+                'secondary-light': '#fef3c7',
+                // 3. Neutral (Slate Dark & Light)
                 dark: '#0f172a',
                 'dark-card': '#1e293b',
                 light: '#f8fafc',
+                // Backward-compatible fallbacks mapped into the 3-color system
+                'accent-rose': '#6b21a8',
+                'accent-coral': '#fbbf24',
+                'accent-teal': '#6b21a8',
+                'accent-sky': '#4c1d95',
+                'accent-emerald': '#d97706',
             },
             fontFamily: {
                 sans: ['Outfit', 'sans-serif'],
